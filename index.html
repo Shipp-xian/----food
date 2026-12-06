@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="恰湘记 —— 长沙美食数字档案：一城烟火，半城湘辣。探寻老长沙的味觉记忆。">
+    <meta name="theme-color" content="#FFD400">
+    <title>恰湘记 | 长沙美食数字档案</title>
+
+    <!-- 思源宋体 / 思源黑体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Zhi+Mang+Xing&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css?v=20261205-14">
+</head>
+<body>
+    <a class="skip-link" href="#main">跳到主内容</a>
+
+    <main id="main">
+        <!-- 2.0 移动端常驻悬浮点单 -->
+        <a href="#menu" class="mobile-order-btn" aria-label="在线点单">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <span>在线点单</span>
+        </a>
+
+        <!-- 2.1 首屏 Hero（1:1 复刻 · 1600×1200 ×2 + 1600×1800 面板） -->
+        <section id="hero" class="fh-hero" aria-labelledby="hero-title">
+            <h1 id="hero-title" class="sr-only">恰湘记 · 长沙美食数字档案</h1>
+
+            <div class="fh-stage">
+                <!-- 面板 1：整图（食物背景 + 卡片 + 标题） -->
+                <div class="fh-panel fh-p1">
+                    <img class="fh-fill" src="assets/figma/panel1.png" width="1600" height="1200" alt="恰湘记长沙美食海报：臭豆腐纸杯特写与 CHANGSHA FOOD LIST" loading="eager" decoding="async">
+                    <img class="fh-abs fh-p1-logo" src="assets/figma/panel1-logo.png" width="318" height="55" alt="" aria-hidden="true">
+                    <a class="fh-abs fh-tab fh-tab1a" href="#story">寻味故事</a>
+                    <a class="fh-abs fh-tab fh-tab1b" href="#menu">必吃榜</a>
+                    <a class="fh-abs fh-tab fh-tab1c" href="#services">服务</a>
+                </div>
+
+                <!-- 面板 2：霸得蛮 -->
+                <div class="fh-panel fh-p2">
+                    <img class="fh-fill" src="assets/figma/panel2-bg.png" width="1600" height="1200" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-rays1" src="assets/figma/panel2-rays.png" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-card2" src="assets/figma/panel2-card.png" width="1299" height="842" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-photo2" src="assets/figma/panel2-photo.png" width="1151" height="618" alt="霸得蛮：长沙臭豆腐与辣炒肥肠" loading="eager" decoding="async">
+                    <img class="fh-abs fh-strip2" src="assets/figma/panel2-strip.png" width="1148" height="181" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-frame2" src="assets/figma/panel2-frame.png" width="1148" height="618" alt="" aria-hidden="true">
+                    <a class="fh-abs fh-box2a fh-tab" href="#story">寻味故事</a>
+                    <a class="fh-abs fh-box2b fh-tab" href="#menu">必吃榜</a>
+                    <a class="fh-abs fh-bar2 fh-tab" href="#services">服务</a>
+                    <img class="fh-abs fh-logo2" src="assets/figma/panel2-logo.png" width="318" height="55" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-title2" src="assets/figma/title-bademan.png" width="754" height="243" alt="霸得蛮" loading="eager" decoding="async">
+                </div>
+
+                <!-- 面板 3：酸辣鲜 -->
+                <div class="fh-panel fh-p3">
+                    <img class="fh-abs fh-rays2" src="assets/figma/panel3-rays.png" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-card3" src="assets/figma/panel3-card.png" width="768" height="1102" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-photo3" src="assets/figma/panel3-photo.png" width="664" height="646" alt="酸辣鲜：剁椒鱼头" loading="eager" decoding="async">
+                    <img class="fh-abs fh-frame3" src="assets/figma/panel3-frame.png" width="664" height="893" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-logo3" src="assets/figma/panel3-logo.png" width="318" height="55" alt="" aria-hidden="true">
+                    <img class="fh-abs fh-title3" src="assets/figma/title-suanlaxian.png" width="435" height="122" alt="酸辣鲜" loading="eager" decoding="async">
+                </div>
+
+                <!-- 跨面板红色大字 -->
+                <img class="fh-bigword" src="assets/figma/big-changsha.png" alt="" aria-hidden="true">
+
+                <!-- 装饰 -->
+                <img class="fh-blur fh-blur1" src="assets/figma/blur-1.png" alt="" aria-hidden="true">
+                <img class="fh-blur fh-blur2" src="assets/figma/blur-2.png" width="1400" height="529" alt="" aria-hidden="true">
+                <img class="fh-decor fh-tofu" src="assets/decor/figma-tofu-sauce.png?v=20261205" alt="臭豆腐" role="button" tabindex="0" aria-label="臭豆腐：点击向左下方移位并放大">
+                <img class="fh-decor fh-onion" src="assets/decor/figma-onion-ring.png?v=20261205" alt="葱油饼" role="button" tabindex="0" aria-label="葱油饼：持续旋转，点击移位并放大">
+                <img class="fh-decor fh-shrimp" src="assets/hero/hero-shrimp-single.png?v=20261205" alt="虾仁" role="button" tabindex="0" aria-label="虾仁：持续旋转，点击移位并放大">
+                <img class="fh-decor fh-crayfish" src="assets/decor/figma-crayfish.png?v=20261205" alt="小龙虾" role="button" tabindex="0" aria-label="小龙虾：点击移位并放大">
+            </div>
+
+            <div class="fh-fade" aria-hidden="true"></div>
+        </section>
+
+        <!-- 2.2 寻味故事 Story -->
+        <section id="story" class="story-section" aria-labelledby="story-title">
+            <div class="container story-container">
+                <div class="story-image reveal">
+                    <img src="assets/story/story-collage.png" width="1151" height="618" alt="长沙市井美食拼盘" loading="eager" decoding="async">
+                    <span class="story-badge">寻味 · 长沙</span>
+                    <span class="story-year">Since 1920</span>
+                </div>
+
+                <div class="story-text reveal">
+                    <p class="story-kicker">CULTURE · 文化溯源</p>
+                    <h2 id="story-title">市井烟火，<br>老长沙的<span class="story-accent">味觉记忆</span></h2>
+                    <p class="story-lead">湘菜的辣，不仅是味觉的刺激，更是湖湘人霸蛮性格的写照。在太平街的青石板路上，在坡子街的烟火气里，我们寻觅那些传承百年的老味道。</p>
+
+                    <ul class="story-points">
+                        <li><strong>酸</strong><span>长沙炒码面的灵魂，一勺老坛酸菜决定一碗面的命</span></li>
+                        <li><strong>辣</strong><span>剁椒鱼头、口味虾、臭豆腐，无辣不欢的湘味基因</span></li>
+                        <li><strong>鲜</strong><span>糖油粑粑、猪油拌粉、刮凉粉，糖与猪油的温柔守候</span></li>
+                    </ul>
+
+                    <a href="#menu" class="story-link">了解更多 →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.25 市井烟火 Gallery（横向自动轮播） -->
+        <section id="gallery" class="gallery-section" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="section-title reveal">
+                    <p class="section-kicker">STREET SCENES · 市井烟火</p>
+                    <h2 id="gallery-title">十张图，看见长沙</h2>
+                    <p class="section-desc">从清晨的粉店到深夜的虾摊，烟火气藏在每一条巷子里。</p>
+                </div>
+            </div>
+
+            <div class="coverflow" role="region" aria-label="长沙市井烟火图片自动轮播">
+                <div class="coverflow-stage">
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-04.png" alt="剁椒鱼头，热气腾腾" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-02.jpg" alt="长沙臭豆腐与特色小吃" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-09.png" alt="老长沙肉丝粉" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-04.jpg" alt="长沙米粉、小吃与茶饮" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-05.jpg" alt="砂锅煲仔饭与配菜" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-06.jpg" alt="香辣炸鸡腿" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-07.jpg" alt="长沙甜品与水果糖水" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-08.png" alt="长沙杯装糖油粑粑" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-05.png" alt="夜市串串" loading="lazy" decoding="async"></figure>
+                    <figure class="coverflow-card"><img src="assets/gallery/gallery-10.jpg" alt="夜市丸子摊位" loading="lazy" decoding="async"></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.3 必吃榜单 Menu -->
+        <section id="menu" class="menu-section" aria-labelledby="menu-title">
+            <div class="container">
+                <div class="section-title reveal">
+                    <p class="section-kicker">TOP LIST · 主理人推荐</p>
+                    <h2 id="menu-title">必吃榜单</h2>
+                    <p class="section-desc">来长沙不吃这三道菜，等于白来。</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="food-card card-red reveal">
+                        <div class="card-image">
+                            <img src="assets/menu/menu-chou-doufu.png" width="1080" height="1080" alt="经典长沙臭豆腐，外酥里嫩" loading="eager" decoding="async">
+                            <span class="rating" aria-label="评分 4.9">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                4.9
+                            </span>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-tag">招牌</span>
+                            <h3>经典臭豆腐</h3>
+                            <p>外酥里嫩，一口爆汁，灵魂是那一勺剁椒蒜水。</p>
+                            <div class="card-bottom">
+                                <span class="price">¥ 12</span>
+                                <button class="add-btn" aria-label="加入购物车，经典臭豆腐">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="food-card card-yellow reveal">
+                        <div class="card-image">
+                            <img src="assets/menu/menu-kou-wei-xia.png" width="270" height="270" alt="秘制长沙口味虾，鲜香麻辣" loading="eager" decoding="async">
+                            <span class="rating" aria-label="评分 4.8">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                4.8
+                            </span>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-tag">热卖</span>
+                            <h3>秘制口味虾</h3>
+                            <p>鲜香麻辣，十三香与蒜蓉的碰撞，深夜食堂的绝对主角。</p>
+                            <div class="card-bottom">
+                                <span class="price">¥ 88</span>
+                                <button class="add-btn" aria-label="加入购物车，秘制口味虾">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="food-card card-green reveal">
+                        <div class="card-image">
+                            <img src="assets/menu/menu-tang-you-ba-ba.png" width="270" height="360" alt="糖油粑粑，甜糯拉丝" loading="eager" decoding="async">
+                            <span class="rating" aria-label="评分 4.7">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                4.7
+                            </span>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-tag">必点</span>
+                            <h3>糖油粑粑</h3>
+                            <p>甜而不腻，软糯拉丝，老长沙街头的心头好。</p>
+                            <div class="card-bottom">
+                                <span class="price">¥ 10</span>
+                                <button class="add-btn" aria-label="加入购物车，糖油粑粑">+</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cart-indicator" aria-live="polite">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="cart-label">已加购</span>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.4 沉浸视频 Video -->
+        <section id="video" class="video-section" aria-labelledby="video-title">
+            <div class="video-bg">
+                <video class="bg-video" autoplay muted loop playsinline preload="metadata" poster="assets/video/poster-stir-fry.jpg" aria-hidden="true">
+                    <source src="assets/video/stir-fry.webm" type="video/webm">
+                    <source src="assets/video/stir-fry.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay-color"></div>
+                <div class="video-steam" aria-hidden="true"></div>
+            </div>
+            <div class="video-overlay">
+                <div class="container reveal">
+                    <p class="video-kicker">CRAFT · 匠心</p>
+                    <h2 id="video-title">猛火快炒，<span>极致锅气</span></h2>
+                    <p class="video-desc">1800℃ 的炒锅、300 秒的翻炒、一勺猪油的点睛——感受湘菜厨师的烹饪艺术。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.5 服务项 Services -->
+        <section id="services" class="services-section" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-title reveal">
+                    <p class="section-kicker">OUR SERVICES · 服务</p>
+                    <h2 id="services-title">四大服务</h2>
+                    <p class="section-desc">线上线下，全链路覆盖你的长沙味。</p>
+                </div>
+
+                <div class="service-grid">
+                    <div class="service-item reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M2 3h20v2H2zM21 7H3v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7z"/>
+                                <path d="M8 11h8M8 15h5"/>
+                            </svg>
+                        </div>
+                        <span class="service-name">在线点单</span>
+                        <span class="service-desc">扫码下单</span>
+                    </div>
+
+                    <div class="service-item reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="8.5" cy="7" r="4"/>
+                                <path d="M20 8v6M23 11h-6"/>
+                            </svg>
+                        </div>
+                        <span class="service-name">外卖配送</span>
+                        <span class="service-desc">30 分钟达</span>
+                    </div>
+
+                    <div class="service-item reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="service-name">免排队取号</span>
+                        <span class="service-desc">提前排号</span>
+                    </div>
+
+                    <div class="service-item reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                                <path d="M20 8v2M21 9h-2"/>
+                            </svg>
+                        </div>
+                        <span class="service-name">会员特权</span>
+                        <span class="service-desc">专属折扣</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 3. 尾屏 Footer（海报重构） -->
+    <footer class="site-footer footer-poster" id="contact">
+        <div class="container">
+            <div class="footer-card">
+                <div class="footer-burst-layer" aria-hidden="true">
+                    <img class="footer-decor footer-chili-dried" src="assets/footer/footer-egg.png" alt="">
+                    <img class="footer-decor footer-chili-fresh" src="assets/footer/decor-chili-fresh.png" alt="">
+                    <img class="footer-decor footer-tofu" src="assets/footer/footer-tofu-box.png" alt="">
+                    <img class="footer-decor footer-shrimp" src="assets/menu/menu-kou-wei-xia.png" alt="">
+                    <img class="footer-decor footer-tofu-block" src="assets/menu/menu-chou-doufu.png" alt="">
+                </div>
+
+                <h2 class="footer-title">恰湘记<span>CHANGSHA FOOD LIST</span></h2>
+                <p class="footer-sub">长沙美食数字档案 · 扫码收藏这一口</p>
+
+                <img class="footer-qr" src="assets/footer/qr-placeholder.png" width="330" height="330" alt="扫码查看恰湘记长沙美食清单">
+                <p class="footer-scan">扫码 · 查看完整必吃清单</p>
+
+                <div class="footer-meta">
+                    <p>📍 长沙市岳麓区麓山路 36 号 · ☎ 0731-8888 8888 · 🕘 10:00 — 22:30</p>
+                    <p>© 2026 恰湘记 · 长沙美食落地页项目 · All Rights Reserved.</p>
+                </div>
+
+                <ul class="social-list footer-social">
+                    <li><a href="#" aria-label="微信">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 10.5c-.6 0-1.1-.5-1.1-1.1s.5-1.1 1.1-1.1 1.1.5 1.1 1.1-.5 1.1-1.1 1.1zm4.6 0c-.6 0-1.1-.5-1.1-1.1s.5-1.1 1.1-1.1 1.1.5 1.1 1.1-.5 1.1-1.1 1.1zm-2.3-7c-3.9 0-7 2.6-7 5.8 0 1.8 1 3.4 2.5 4.5l-.6 1.8 2.2-1.1c.9.2 1.8.3 2.9.3l.7-.1c-.2-.6-.3-1.3-.3-2 0-3.3 3.1-5.9 6.9-5.9.4 0 .8 0 1.2.1C16.3 4.7 13.7 3.5 11 3.5zm8.8 8.1c-.2 0-.4-.1-.6-.1-3.3 0-6 2.2-6 4.9s2.7 4.9 6 4.9c.7 0 1.4-.1 2-.3l1.8.9-.5-1.5c1.2-1 1.9-2.4 1.9-3.9 0-2.7-2.7-4.9-6-4.9zm-2.2 3.1c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9zm4.4 0c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"/></svg>
+                    </a></li>
+                    <li><a href="#" aria-label="微博">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 4c-4.4 0-8 2.5-8 5.5 0 1.9 1.4 3.7 3.6 4.9l-1 3 3.5-1.7c.9.2 1.8.3 2 .3.2 0 .3 0 .3-.1-.5-1.4-1-3.2-1-4.5 0-3.9 3.1-7.1 7-7.1 1.3 0 2.6.4 3.6 1.1C17 4.2 13.7 4 10 4zm9 5.8c-2.2 0-4 1.5-4 3.3 0 1.8 1.8 3.3 4 3.3 2.2 0 4-1.5 4-3.3 0-1.8-1.8-3.3-4-3.3zm.9 3.7c-.3.4-.8.5-1.4.4-.3-.1-.5-.3-.6-.6 0-.1 0-.1 0-.2.1-.1.3-.1.4-.1h.1c.2.1.4.3.5.5zm-2.5-1c-.2.3-.4.3-.7.2-.2 0-.3-.2-.3-.4 0-.1.1-.1.1-.2h.1c.1 0 .2 0 .2.1.1 0 .2.2.1.3z"/></svg>
+                    </a></li>
+                    <li><a href="#" aria-label="小红书">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.2 15.4c-.6.1-1.1-.2-1.2-.8l-.3-1.5c-.6 0-1.5-.5-1.9-1.4-.5-1.1-.3-2.4.5-3.2.3-.4.9-.4 1.2 0 .3.4.2.9-.2 1.2-.4.3-.4.8-.1 1.1.3.4.9.4 1.2.1.3-.2.5-.5.4-.9-.1-.3 0-.7.3-.8.3-.2.7-.1.9.2.4.4 1 1.2.6 2.4-.3 1.2-1.3 2.5-2.6 2.8.3-.3.5-.8.4-1.3.8.2 1.5 0 2-.4.5-.4.8-1.1.7-1.8-.1-.7-.4-1.2-1-1.4-.5-.2-1.1.1-1.2.6-.1.3.1.6.4.7.3.1.5.4.4.7 0 .3-.2.6-.5.7-.5.1-.8-.1-.9-.4l-.2-1c-.1-.4-.4-.6-.8-.6-.4 0-.7.3-.7.7 0 .3.2.6.4.8.3.3.4.7.3 1.1l.2 1c.1.4.5.6.9.5 1.4-.1 2.7-.8 3.4-2 .7-1.2.7-2.7-.1-3.9-.7-1-2-1.5-3.2-1.2-.4.1-.7.4-.8.8-.1.4.1.8.5.9.3.1.6-.1.7-.4z"/></svg>
+                    </a></li>
+                    <li><a href="#" aria-label="抖音">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 6.5c-1.2-.8-2.3-1.7-3.4-2.6-.1-.1-.2-.2-.2-.3V3.5c-.1 0-.2 0-.3 0H15c-.1 0-.1 0-.1.1v10.2c0 2-1.6 3.6-3.6 3.6-2 0-3.6-1.6-3.6-3.6s1.6-3.6 3.6-3.6c.4 0 .8.1 1.2.2V8.8c-.4-.1-.8-.1-1.2-.1-2.7 0-4.9 2.2-4.9 4.9s2.2 4.9 4.9 4.9 4.9-2.2 4.9-4.9V8.1c.8.5 1.7 1 2.5 1.7.1.1.2.2.3.2V6.5c.1 0 .2 0 .3 0h.1z"/></svg>
+                    </a></li>
+                </ul>
+
+                <div class="footer-blue-bar" aria-hidden="true"></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=20261205-12" defer></script>
+</body>
+</html>
